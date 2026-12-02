@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+data/aggregated/*
+
+# Preserve folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/aggregated/.gitkeep
+
+# Anaconda
+anaconda_projects/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Power BI temporary files
+*.tmp
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
